@@ -1,5 +1,8 @@
 Welcome to the groceries wiki!
 
+Documentation for libraries included:
+http://bootstrap-datepicker.readthedocs.io/en/latest/methods.html#
+
 Branches to not merge into master:
 * nested_attributes_checkboxes: see commit message
 
